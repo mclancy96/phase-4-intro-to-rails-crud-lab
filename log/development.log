@@ -1,0 +1,13 @@
+  [1m[35m (0.1ms)[0m  [1m[35mCREATE TABLE "schema_migrations" ("version" varchar NOT NULL PRIMARY KEY) /*application='Phase4IntroToRailsCrudLab'*/[0m
+  [1m[35m (0.1ms)[0m  [1m[35mCREATE TABLE "ar_internal_metadata" ("key" varchar NOT NULL PRIMARY KEY, "value" varchar, "created_at" datetime(6) NOT NULL, "updated_at" datetime(6) NOT NULL) /*application='Phase4IntroToRailsCrudLab'*/[0m
+  [1m[36mActiveRecord::InternalMetadata Load (0.0ms)[0m  [1m[34mSELECT * FROM "ar_internal_metadata" WHERE "ar_internal_metadata"."key" = 'environment' ORDER BY "ar_internal_metadata"."key" ASC LIMIT 1 /*application='Phase4IntroToRailsCrudLab'*/[0m
+  [1m[36mActiveRecord::InternalMetadata Create (0.1ms)[0m  [1m[32mINSERT INTO "ar_internal_metadata" ("key", "value", "created_at", "updated_at") VALUES ('environment', 'development', '2025-08-20 12:23:20.776210', '2025-08-20 12:23:20.776212') RETURNING "key" /*application='Phase4IntroToRailsCrudLab'*/[0m
+  [1m[36mActiveRecord::SchemaMigration Load (0.0ms)[0m  [1m[34mSELECT "schema_migrations"."version" FROM "schema_migrations" ORDER BY "schema_migrations"."version" ASC /*application='Phase4IntroToRailsCrudLab'*/[0m
+Started GET "/" for 127.0.0.1 at 2025-08-20 08:27:09 -0400
+  [1m[36mActiveRecord::SchemaMigration Load (0.1ms)[0m  [1m[34mSELECT "schema_migrations"."version" FROM "schema_migrations" ORDER BY "schema_migrations"."version" ASC /*application='Phase4IntroToRailsCrudLab'*/[0m
+Processing by Rails::WelcomeController#index as HTML
+  Rendering /Users/mike.clancy/.asdf/installs/ruby/3.3.5/lib/ruby/gems/3.3.0/gems/railties-7.1.5.2/lib/rails/templates/rails/welcome/index.html.erb
+  Rendered /Users/mike.clancy/.asdf/installs/ruby/3.3.5/lib/ruby/gems/3.3.0/gems/railties-7.1.5.2/lib/rails/templates/rails/welcome/index.html.erb (Duration: 0.3ms | Allocations: 359)
+Completed 200 OK in 48ms (Views: 4.7ms | ActiveRecord: 0.0ms | Allocations: 7749)
+
+
